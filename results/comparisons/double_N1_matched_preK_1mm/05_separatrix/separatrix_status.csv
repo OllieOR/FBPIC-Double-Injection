@@ -1,0 +1,43 @@
+case,iteration,first_period,separatrix_status,closed
+20% N1 · original,2000,resolved,closed,True
+Mid-N1 matched,2000,resolved,closed,True
+5% N1 · matched pre-K,2000,resolved,closed,True
+20% N1 · original,3500,resolved,closed,True
+Mid-N1 matched,3500,resolved,closed,True
+5% N1 · matched pre-K,3500,resolved,closed,True
+20% N1 · original,4000,resolved,closed,True
+Mid-N1 matched,4000,resolved,closed,True
+5% N1 · matched pre-K,4000,resolved,closed,True
+20% N1 · original,4500,resolved,closed,True
+Mid-N1 matched,4500,resolved,closed,True
+5% N1 · matched pre-K,4500,resolved,closed,True
+20% N1 · original,6000,resolved,closed,True
+Mid-N1 matched,6000,resolved,closed,True
+5% N1 · matched pre-K,6000,resolved,closed,True
+20% N1 · original,8000,resolved,closed,True
+Mid-N1 matched,8000,resolved,closed,True
+5% N1 · matched pre-K,8000,resolved,closed,True
+20% N1 · original,10000,resolved,closed,True
+Mid-N1 matched,10000,resolved,closed,True
+5% N1 · matched pre-K,10000,resolved,closed,True
+20% N1 · original,10750,resolved,closed,True
+Mid-N1 matched,10750,resolved,closed,True
+5% N1 · matched pre-K,10750,resolved,closed,True
+20% N1 · original,12000,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+Mid-N1 matched,12000,resolved,closed,True
+5% N1 · matched pre-K,12000,resolved,closed,True
+20% N1 · original,14000,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+Mid-N1 matched,14000,resolved,closed,True
+5% N1 · matched pre-K,14000,resolved,closed,True
+20% N1 · original,16000,resolved,closed,True
+Mid-N1 matched,16000,resolved,closed,True
+5% N1 · matched pre-K,16000,resolved,closed,True
+20% N1 · original,17000,resolved,closed,True
+Mid-N1 matched,17000,resolved,closed,True
+5% N1 · matched pre-K,17000,resolved,closed,True
+20% N1 · original,18000,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+Mid-N1 matched,18000,resolved,closed,True
+5% N1 · matched pre-K,18000,resolved,closed,True
+20% N1 · original,19950,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+Mid-N1 matched,19950,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False
+5% N1 · matched pre-K,19950,First complete wake period is not resolved in the saved field window.,First complete wake period is not resolved in the saved field window.,False

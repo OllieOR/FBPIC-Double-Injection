@@ -1,0 +1,20 @@
+F_band mathematical self-test passed.
+  Double injection 1 mm: 1/7 · iteration 0
+  Double injection 1 mm: 7/7 · iteration 19950
+  N1 5% · fresh 1 mm: 1/7 · iteration 0
+  N1 5% · fresh 1 mm: 7/7 · iteration 19950
+  5% N1 · matched pre-K: 1/7 · iteration 0
+  5% N1 · matched pre-K: 7/7 · iteration 19950
+Testing chirp and radial
+Testing curves
+Testing laser
+Testing wake
+Testing selection
+Testing spectra & phase
+Testing F_band
+Testing field/charge
+Testing density profiles and cohort
+Testing separatrix
+Testing fixed ID
+Testing 20% restart overlap
+THREE DOUBLE-INJECTION SYNTHETIC END-TO-END PASSED: 44 figures; full 00–08, all six N1/N2, 400/101 reader, dose profiles and fixed ID.
